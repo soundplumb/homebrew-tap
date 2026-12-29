@@ -6,7 +6,7 @@ Install SoundPlumb CLI on macOS (Apple Silicon and Intel) or Linux x64:
 brew install soundplumb/tap/soundplumb
 ```
 
-The release formula (`Formula/soundplumb.rb`) updates from `SHA256SUMS.txt` on each tagged release in [soundplumb/soundplumb](https://github.com/soundplumb/soundplumb/releases). macOS binaries are ad-hoc signed, not Apple notarized; `install.sh` clears the quarantine attribute automatically.
+The release formula (`Formula/soundplumb.rb`) updates from `SHA256SUMS.txt` on each tagged release in [soundplumb/soundplumb](https://github.com/soundplumb/soundplumb/releases). macOS binaries are ad-hoc signed, not Apple notarized. If Gatekeeper prompts after a Homebrew install, run `xattr -d com.apple.quarantine "$(which soundplumb)"`.
 
 Documentation: [https://soundplumb.mellowdata.net](https://soundplumb.mellowdata.net)
 
